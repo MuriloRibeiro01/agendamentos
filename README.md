@@ -44,7 +44,7 @@ Para rodar este projeto em seu ambiente local, siga os passos abaixo.
 
 ```bash
 # 1. Clone o repositório
-git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+git clone [https://github.com/MuriloRibeiro01/agendamentos.git](https://github.com/MuriloRibeiro01/agendamentos.git)
 
 # 2. Navegue até a pasta do projeto
 cd nome-do-projeto
@@ -70,5 +70,5 @@ php artisan key:generate
 # 9. Execute as migrations para criar as tabelas no banco
 php artisan migrate
 
-# 10. Se estiver usando Laragon, acesse a URL automática (ex: [http://nome-do-projeto.test](http://nome-do-projeto.test))
+# 10. Se estiver usando Laragon, acesse a URL automática (ex: [http://agendamentos.test](http://agendamentos.test))
 ```
